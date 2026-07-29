@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creating Function</title>
+</head>
+<body>
+  <p id="demo"></p>
+  <script>
+  function My_function(val){
+    document.getElementById("demo").innerHTML=val*val;
+  }
+  My_function(5);
+  </script>
+  <script>
+    let x= function(){
+      alert("Hellow");
+    }
+    let y=x;
+    document.getElementById("demo").innerHTML=y();
+  </script>
+  
+  <script>
+    var Myfunction= new Function("a","b","return a+b");
+    var g= Myfunction(2,3);
+     document.getElementById("demo").innerHTML="The sum is "+g;
+  </script>
+  <script>
+    (function(){
+      alert("Welcome Friends")
+    })()
+  </script>
+  <script>
+    function product(a,b){
+      return a*b;
+    }
+    let p=product(2,4)*5;
+    document.getElementById("demo").innerHTML="The product is "+p;
+  </script>
+  <script>
+    var body="return Math.PI * rad*rad";
+    var circle=new Function ("rad",body);
+    alert(circle(5));
+  </script>
+  <script>
+    const Myfunc=(a,b,c)=>{return a*b*c}
+    let product =Myfunc(2,3,4);
+    document.getElementById("demo").innerHTML="The product of three digits is "+product;
+  </script>
+  <script>
+    function* generateSequence(){
+      yield 1;
+      yield 2;
+      yield 3;
+    }
+    let generator=generateFunc();
+    let one = generate.next();
+    let two = generate.next();
+    let three = generate.next();
+    alert(JSON.stringify(one));
+    alert(JSON.stringify(two));
+    alert(JSON.stringify(three));
+  </script>
+</body>
+</html>
